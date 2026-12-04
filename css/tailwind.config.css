@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4836ee;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
