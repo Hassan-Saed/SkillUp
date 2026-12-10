@@ -32,9 +32,11 @@
     </script>
   </head>
   <body>
-    <header class="py-4 border-b border-gray-200">
+    <header class="border-b border-slate-200 py-4">
       <!-- Navbar section -->
-      <div class="container mx-auto px-5 flex items-center justify-between">
+      <div
+        class="container mx-auto flex max-w-300 items-center justify-between px-5"
+      >
         <div class="logo">
           <img
             src="assets/images/logo.png"
@@ -42,15 +44,15 @@
             class="w-51.25"
           />
         </div>
-        <nav class="flex items-center gap-7 font-semibold text-[#45556C]">
-          <a href="#" class="text-[#4F39F6]">Home</a>
+        <nav class="flex items-center gap-7 font-semibold text-slate-600">
+          <a href="#" class="text-indigo-600">Home</a>
           <a href="#">Courses</a>
           <a href="#">Instructors</a>
-          <a href="#" class="text-[#4F39F6]">About</a>
-          <a href="#" class="text-[#4F39F6]">Contact</a>
+          <a href="#" class="text-indigo-600">About</a>
+          <a href="#" class="text-indigo-600">Contact</a>
         </nav>
         <button
-          class="bg-[#4F39F6] text-white py-2.5 px-5 rounded-[10px] cursor-pointer"
+          class="cursor-pointer rounded-lg bg-indigo-600 px-5 py-2.5 text-white"
         >
           Explore Courses
         </button>
@@ -61,62 +63,56 @@
     <main>
       <!-- hero section -->
       <section class="hero py-16">
-        <div class="container mx-auto px-5 flex">
+        <div class="container mx-auto flex max-w-300 px-5">
           <div class="text-box">
             <div
-              class="inline-flex items-center gap-2 rounded-full border border-[#E0E7FF] bg-[#EEF2FF] px-3.5 py-1.5 text-sm font-bold text-[#4F39F6]"
+              class="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-3.5 py-1.5 text-sm font-bold text-indigo-600"
             >
-              <i class="fa-solid fa-star text-xs text-[#615FFF]"></i>
+              <i class="fa-solid fa-star text-xs text-indigo-500"></i>
               <span>Trusted by 700+ students</span>
             </div>
             <h1
-              class="text-[#0F172A] font-extrabold text-[52px] max-w-145 leading-[1.15] tracking-tight mt-5"
+              class="mt-5 max-w-145 text-5xl font-extrabold leading-tight tracking-tight text-slate-900"
             >
               Learn Skills That Move Your Career Forward
             </h1>
-            <p class="text-[#62748E] font-normal text-[18px] max-w-120 mt-4">
+            <p class="mt-4 max-w-120 text-lg font-normal text-slate-500">
               Practical technology and business courses delivered by experienced
               instructors and designed around real-world projects.
             </p>
             <!-- Action Buttons -->
             <div class="mt-8 flex flex-wrap items-stretch gap-4">
               <button
-                class="inline-flex items-center gap-2 rounded-[10px] bg-[#4F39F6] hover:bg-[#432DD7] px-6 py-3 text-base font-semibold text-white transition cursor-pointer"
+                class="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-indigo-600 px-6 py-3 text-base font-semibold text-white transition hover:bg-indigo-700"
               >
                 <span>Explore Courses</span>
                 <i class="fa-solid fa-arrow-right text-sm"></i>
               </button>
 
               <button
-                class="inline-flex items-center justify-center rounded-[10px] border border-[#E2E8F0] bg-white hover:bg-gray-50 px-6 py-3 text-base font-semibold text-[#4F39F6] transition cursor-pointer"
+                class="inline-flex cursor-pointer items-center justify-center rounded-lg border border-slate-200 bg-white px-6 py-3 text-base font-semibold text-indigo-600 transition hover:bg-slate-50"
               >
                 Meet Our Instructors
               </button>
             </div>
             <!-- Statics Section -->
             <div
-              class="mt-6 flex w-full items-start gap-8 border-t border-[#F1F5F9] pt-6"
+              class="mt-6 flex w-full items-start gap-8 border-t border-slate-100 pt-6"
             >
               <!-- Segment 1 -->
               <div class="flex-1">
-                <h3 class="text-2xl font-extrabold text-[#0F172A]">20+</h3>
-                <p class="mt-1 text-sm text-[#62748E] text-[12px]">
-                  Practical Courses
-                </p>
+                <h3 class="text-2xl font-extrabold text-slate-900">20+</h3>
+                <p class="mt-1 text-xs text-slate-500">Practical Courses</p>
               </div>
               <!-- Segment 2 -->
               <div class="flex-1">
-                <h3 class="text-2xl font-extrabold text-[#0F172A]">10+</h3>
-                <p class="mt-1 text-sm text-[#62748E] text-[12px]">
-                  Expert Instructors
-                </p>
+                <h3 class="text-2xl font-extrabold text-slate-900">10+</h3>
+                <p class="mt-1 text-xs text-slate-500">Expert Instructors</p>
               </div>
               <!-- Segment 3 -->
               <div class="flex-1">
-                <h3 class="text-2xl font-extrabold text-[#0F172A]">700+</h3>
-                <p class="mt-1 text-sm text-[12px] text-[#62748E]">
-                  Students Enrolled
-                </p>
+                <h3 class="text-2xl font-extrabold text-slate-900">700+</h3>
+                <p class="mt-1 text-xs text-slate-500">Students Enrolled</p>
               </div>
             </div>
           </div>
@@ -124,26 +120,26 @@
           <div class="image-box relative flex-1">
             <img
               src="assets/images/img_hero.jpg"
-              class="w-full rounded-2xl h-auto"
+              class="h-auto w-full rounded-2xl"
               alt="image for hero section image box class"
             />
             <!-- Floating Card -->
             <div
-              class="absolute -bottom-5 -left-6 flex items-center gap-3.5 rounded-[14px] border border-[#F1F5F9] bg-white px-4 py-3.5 shadow-[0_12px_32px_rgba(15,23,42,0.08)]"
+              class="absolute -bottom-5 -left-6 flex items-center gap-3.5 rounded-xl border border-slate-100 bg-white px-4 py-3.5 shadow-lg"
             >
               <!-- Icon Box -->
               <div
-                class="flex h-11 w-11 gap-3 items-center justify-center border-[#F1F5F9]"
+                class="flex h-11 w-11 items-center justify-center gap-3 border-slate-100"
               >
                 <img src="assets/images/Container.png" alt="container icon" />
               </div>
 
               <!-- Card Text -->
               <div>
-                <h4 class="text-[14px] font-bold leading-tight text-[#0F172A]">
+                <h4 class="text-sm font-bold leading-tight text-slate-900">
                   Project-Based Learning
                 </h4>
-                <p class="mt-0.5 text-[12px] font-normal text-[#62748E]">
+                <p class="mt-0.5 text-xs font-normal text-slate-500">
                   Build real things from day one
                 </p>
               </div>
@@ -153,11 +149,11 @@
       </section>
       <!-- End Hero Section -->
       <!-- Categories section -->
-      <section class="categories py-10 bg-[#F8FAFC]">
-        <div class="container mx-auto px-5">
+      <section class="categories bg-slate-50 py-10">
+        <div class="container mx-auto max-w-300 px-5">
           <!-- Section Title -->
           <h2
-            class="text-center text-[12px] font-bold uppercase tracking-[0.08em] text-[#62748E]"
+            class="text-center text-xs font-bold uppercase tracking-wider text-slate-500"
           >
             BROWSE BY CATEGORY
           </h2>
@@ -169,51 +165,51 @@
             <!-- Frontend -->
             <a
               href="#"
-              class="inline-flex items-center gap-2 rounded-full border border-[#EDE9FE] bg-[#F5F3FF] px-5 py-2.5 text-[14px] font-semibold text-[#7F22FE] transition hover:bg-[#EDE9FE]/70"
+              class="inline-flex items-center gap-2 rounded-full border border-violet-100 bg-violet-50 px-5 py-2.5 text-sm font-semibold text-violet-600 transition hover:bg-violet-100/70"
             >
               <i data-lucide="code" class="size-4 shrink-0"></i>
               <span>Frontend</span>
-              <span class="text-[12px] font-medium text-[#A78BFA]">2</span>
+              <span class="text-xs font-medium text-violet-400">2</span>
             </a>
 
             <!-- WordPress -->
             <a
               href="#"
-              class="inline-flex items-center gap-2 rounded-full border border-[#E0F2FE] bg-[#F0F9FF] px-5 py-2.5 text-[14px] font-semibold text-[#0084D1] transition hover:bg-[#E0F2FE]/70"
+              class="inline-flex items-center gap-2 rounded-full border border-sky-100 bg-sky-50 px-5 py-2.5 text-sm font-semibold text-sky-600 transition hover:bg-sky-100/70"
             >
               <i data-lucide="globe" class="size-4 shrink-0"></i>
               <span>WordPress</span>
-              <span class="text-[12px] font-medium text-[#7DD3FC]">2</span>
+              <span class="text-xs font-medium text-sky-300">2</span>
             </a>
 
             <!-- Leadership -->
             <a
               href="#"
-              class="inline-flex items-center gap-2 rounded-full border border-[#FFEDD5] bg-[#FFF7ED] px-5 py-2.5 text-[14px] font-semibold text-[#F54900] transition hover:bg-[#FFEDD5]/70"
+              class="inline-flex items-center gap-2 rounded-full border border-orange-100 bg-orange-50 px-5 py-2.5 text-sm font-semibold text-orange-600 transition hover:bg-orange-100/70"
             >
               <i data-lucide="users" class="size-4 shrink-0"></i>
               <span>Leadership</span>
-              <span class="text-[12px] font-medium text-[#FDBA74]">1</span>
+              <span class="text-xs font-medium text-orange-300">1</span>
             </a>
 
             <!-- Entrepreneurship -->
             <a
               href="#"
-              class="inline-flex items-center gap-2 rounded-full border border-[#D1FAE5] bg-[#ECFDF5] px-5 py-2.5 text-[14px] font-semibold text-[#009966] transition hover:bg-[#D1FAE5]/70"
+              class="inline-flex items-center gap-2 rounded-full border border-emerald-100 bg-emerald-50 px-5 py-2.5 text-sm font-semibold text-emerald-600 transition hover:bg-emerald-100/70"
             >
               <i data-lucide="briefcase" class="size-4 shrink-0"></i>
               <span>Entrepreneurship</span>
-              <span class="text-[12px] font-medium text-[#6EE7B7]">1</span>
+              <span class="text-xs font-medium text-emerald-300">1</span>
             </a>
 
             <!-- Backend -->
             <a
               href="#"
-              class="inline-flex items-center gap-2 rounded-full border border-[#E0E7FF] bg-[#EEF2FF] px-5 py-2.5 text-[14px] font-semibold text-[#4F39F6] transition hover:bg-[#E0E7FF]/70"
+              class="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-5 py-2.5 text-sm font-semibold text-indigo-600 transition hover:bg-indigo-100/70"
             >
               <i data-lucide="zap" class="size-4 shrink-0"></i>
               <span>Backend</span>
-              <span class="text-[12px] font-medium text-[#A5B4FC]">0</span>
+              <span class="text-xs font-medium text-indigo-300">0</span>
             </a>
           </div>
         </div>
@@ -228,11 +224,11 @@
           >
             <div>
               <h2
-                class="text-[38px] font-bold leading-[47.5px] tracking-normal text-[#0F172B]"
+                class="text-4xl font-bold leading-tight tracking-normal text-slate-900"
               >
                 Featured Courses
               </h2>
-              <p class="mt-2 text-[15px] font-normal text-[#62748E]">
+              <p class="mt-2 text-base font-normal text-slate-500">
                 Explore practical courses designed to help you build real
                 skills.
               </p>
@@ -240,7 +236,7 @@
 
             <a
               href="#"
-              class="inline-flex h-[41.37px] w-fit items-center justify-center gap-1.5 rounded-[10px] border border-[#E2E8F0] bg-white px-4 text-[14px] font-semibold text-[#4F39F6] transition hover:bg-gray-50"
+              class="inline-flex h-10 w-fit items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 text-sm font-semibold text-indigo-600 transition hover:bg-slate-50"
             >
               <span>View All Courses</span>
               <i data-lucide="chevron-right" class="size-4"></i>
@@ -253,7 +249,7 @@
           >
             <!-- Card 1 -->
             <article
-              class="flex flex-col overflow-hidden rounded-2xl border border-[#E2E8F0]/80 bg-white shadow-[0_2px_10px_rgba(15,23,42,0.03)] transition hover:shadow-md"
+              class="flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs transition hover:shadow-md"
             >
               <img
                 src="assets/images/Image (WordPress Website Development).png"
@@ -265,12 +261,12 @@
                 <!-- Badges -->
                 <div class="flex items-center gap-2">
                   <span
-                    class="rounded-full bg-[#E0F2FE] px-3 py-1 text-[12px] font-semibold text-[#0284C7]"
+                    class="rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-600"
                   >
                     WordPress
                   </span>
                   <span
-                    class="rounded-full bg-[#DCFCE7] px-3 py-1 text-[12px] font-semibold text-[#16A34A]"
+                    class="rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-600"
                   >
                     Beginner
                   </span>
@@ -278,12 +274,12 @@
 
                 <!-- Title & Description -->
                 <h3
-                  class="mt-3.5 text-[17px] font-bold leading-snug text-[#0F172B]"
+                  class="mt-3.5 text-lg font-bold leading-snug text-slate-900"
                 >
                   WordPress Website Development
                 </h3>
                 <p
-                  class="mt-2 line-clamp-2 text-[14px] leading-relaxed text-[#62748E]"
+                  class="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-500"
                 >
                   Build complete, professional WordPress websites from scratch.
                   Learn installation, theme customization, and plugin
@@ -293,9 +289,7 @@
                 <!-- Bottom Wrapper (Meta + Footer aligned across all cards) -->
                 <div class="mt-auto pt-4">
                   <!-- Course Meta -->
-                  <div
-                    class="flex items-center gap-4 text-[12px] text-[#94A3B8]"
-                  >
+                  <div class="flex items-center gap-4 text-xs text-slate-400">
                     <span class="inline-flex items-center gap-1.5">
                       <i data-lucide="clock" class="size-3.5"></i>
                       <span>24 Hours</span>
@@ -308,7 +302,7 @@
 
                   <!-- Card Footer -->
                   <div
-                    class="mt-4 flex items-center justify-between gap-2 border-t border-[#F1F5F9] pt-4"
+                    class="mt-4 flex items-center justify-between gap-2 border-t border-slate-100 pt-4"
                   >
                     <div class="flex min-w-0 items-center gap-2">
                       <img
@@ -316,20 +310,18 @@
                         alt="Ahmed Mohamed"
                         class="size-7 shrink-0 rounded-full object-cover"
                       />
-                      <span
-                        class="truncate text-[13px] font-medium text-[#475569]"
-                      >
+                      <span class="truncate text-sm font-medium text-slate-600">
                         Ahmed Mohamed
                       </span>
                     </div>
 
                     <div class="flex shrink-0 items-center gap-2.5">
-                      <span class="text-[16px] font-extrabold text-[#0F172B]">
+                      <span class="text-base font-extrabold text-slate-900">
                         $120
                       </span>
                       <a
                         href="#"
-                        class="whitespace-nowrap rounded-full bg-[#4F39F6] px-3.5 py-2 text-[12px] font-semibold text-white transition hover:bg-[#432DD7]"
+                        class="whitespace-nowrap rounded-full bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-indigo-700"
                       >
                         View Course
                       </a>
@@ -341,7 +333,7 @@
 
             <!-- Card 2 -->
             <article
-              class="flex flex-col overflow-hidden rounded-2xl border border-[#E2E8F0]/80 bg-white shadow-[0_2px_10px_rgba(15,23,42,0.03)] transition hover:shadow-md"
+              class="flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs transition hover:shadow-md"
             >
               <img
                 src="assets/images/Image (Dynamic Websites with ACF).png"
@@ -353,12 +345,12 @@
                 <!-- Badges -->
                 <div class="flex items-center gap-2">
                   <span
-                    class="rounded-full bg-[#E0F2FE] px-3 py-1 text-[12px] font-semibold text-[#0284C7]"
+                    class="rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-600"
                   >
                     WordPress
                   </span>
                   <span
-                    class="rounded-full bg-[#FEF3C7] px-3 py-1 text-[12px] font-semibold text-[#B45309]"
+                    class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-700"
                   >
                     Intermediate
                   </span>
@@ -366,12 +358,12 @@
 
                 <!-- Title & Description -->
                 <h3
-                  class="mt-3.5 text-[17px] font-bold leading-snug text-[#0F172B]"
+                  class="mt-3.5 text-lg font-bold leading-snug text-slate-900"
                 >
                   Dynamic Websites with ACF
                 </h3>
                 <p
-                  class="mt-2 line-clamp-2 text-[14px] leading-relaxed text-[#62748E]"
+                  class="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-500"
                 >
                   Master Advanced Custom Fields to create flexible, data-driven
                   WordPress sites. Build custom post types and dynamic
@@ -381,9 +373,7 @@
                 <!-- Bottom Wrapper -->
                 <div class="mt-auto pt-4">
                   <!-- Course Meta -->
-                  <div
-                    class="flex items-center gap-4 text-[12px] text-[#94A3B8]"
-                  >
+                  <div class="flex items-center gap-4 text-xs text-slate-400">
                     <span class="inline-flex items-center gap-1.5">
                       <i data-lucide="clock" class="size-3.5"></i>
                       <span>18 Hours</span>
@@ -396,7 +386,7 @@
 
                   <!-- Card Footer -->
                   <div
-                    class="mt-4 flex items-center justify-between gap-2 border-t border-[#F1F5F9] pt-4"
+                    class="mt-4 flex items-center justify-between gap-2 border-t border-slate-100 pt-4"
                   >
                     <div class="flex min-w-0 items-center gap-2">
                       <img
@@ -404,20 +394,18 @@
                         alt="Ahmed Mohamed"
                         class="size-7 shrink-0 rounded-full object-cover"
                       />
-                      <span
-                        class="truncate text-[13px] font-medium text-[#475569]"
-                      >
+                      <span class="truncate text-sm font-medium text-slate-600">
                         Ahmed Mohamed
                       </span>
                     </div>
 
                     <div class="flex shrink-0 items-center gap-2.5">
-                      <span class="text-[16px] font-extrabold text-[#0F172B]">
+                      <span class="text-base font-extrabold text-slate-900">
                         $100
                       </span>
                       <a
                         href="#"
-                        class="whitespace-nowrap rounded-full bg-[#4F39F6] px-3.5 py-2 text-[12px] font-semibold text-white transition hover:bg-[#432DD7]"
+                        class="whitespace-nowrap rounded-full bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-indigo-700"
                       >
                         View Course
                       </a>
@@ -429,7 +417,7 @@
 
             <!-- Card 3 -->
             <article
-              class="flex flex-col overflow-hidden rounded-2xl border border-[#E2E8F0]/80 bg-white shadow-[0_2px_10px_rgba(15,23,42,0.03)] transition hover:shadow-md"
+              class="flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs transition hover:shadow-md"
             >
               <img
                 src="assets/images/Image (Frontend Development Fundamentals).png"
@@ -441,12 +429,12 @@
                 <!-- Badges -->
                 <div class="flex items-center gap-2">
                   <span
-                    class="rounded-full bg-[#F3E8FF] px-3 py-1 text-[12px] font-semibold text-[#7C3AED]"
+                    class="rounded-full bg-purple-100 px-3 py-1 text-xs font-semibold text-violet-600"
                   >
                     Frontend
                   </span>
                   <span
-                    class="rounded-full bg-[#DCFCE7] px-3 py-1 text-[12px] font-semibold text-[#16A34A]"
+                    class="rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-600"
                   >
                     Beginner
                   </span>
@@ -454,12 +442,12 @@
 
                 <!-- Title & Description -->
                 <h3
-                  class="mt-3.5 text-[17px] font-bold leading-snug text-[#0F172B]"
+                  class="mt-3.5 text-lg font-bold leading-snug text-slate-900"
                 >
                   Frontend Development Fundamentals
                 </h3>
                 <p
-                  class="mt-2 line-clamp-2 text-[14px] leading-relaxed text-[#62748E]"
+                  class="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-500"
                 >
                   Start your web development journey with HTML, CSS, and
                   JavaScript. Build real projects and responsive layouts from
@@ -469,9 +457,7 @@
                 <!-- Bottom Wrapper -->
                 <div class="mt-auto pt-4">
                   <!-- Course Meta -->
-                  <div
-                    class="flex items-center gap-4 text-[12px] text-[#94A3B8]"
-                  >
+                  <div class="flex items-center gap-4 text-xs text-slate-400">
                     <span class="inline-flex items-center gap-1.5">
                       <i data-lucide="clock" class="size-3.5"></i>
                       <span>30 Hours</span>
@@ -484,28 +470,26 @@
 
                   <!-- Card Footer -->
                   <div
-                    class="mt-4 flex items-center justify-between gap-2 border-t border-[#F1F5F9] pt-4"
+                    class="mt-4 flex items-center justify-between gap-2 border-t border-slate-100 pt-4"
                   >
                     <div class="flex min-w-0 items-center gap-2">
                       <img
                         src="assets/images/Sara_Ph.jpg"
-                        alt="Ahmed Mohamed"
+                        alt="Sara Ahmed"
                         class="size-7 shrink-0 rounded-full object-cover"
                       />
-                      <span
-                        class="truncate text-[13px] font-medium text-[#475569]"
-                      >
+                      <span class="truncate text-sm font-medium text-slate-600">
                         Sara Ahmed
                       </span>
                     </div>
 
                     <div class="flex shrink-0 items-center gap-2.5">
-                      <span class="text-[16px] font-extrabold text-[#0F172B]">
+                      <span class="text-base font-extrabold text-slate-900">
                         $140
                       </span>
                       <a
                         href="#"
-                        class="whitespace-nowrap rounded-full bg-[#4F39F6] px-3.5 py-2 text-[12px] font-semibold text-white transition hover:bg-[#432DD7]"
+                        class="whitespace-nowrap rounded-full bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-indigo-700"
                       >
                         View Course
                       </a>
@@ -519,17 +503,17 @@
       </section>
       <!-- End Courses Section -->
       <!-- Why Learn With Us Section -->
-      <section class="why-us bg-[#F8FAFC] px-8 py-20">
+      <section class="why-us bg-slate-50 px-8 py-20">
         <div class="container mx-auto max-w-300">
           <!-- Section Header -->
           <div class="mx-auto max-w-135 text-center">
             <h2
-              class="text-[38px] font-bold leading-[47.5px] tracking-normal text-[#0F172B]"
+              class="text-4xl font-bold leading-tight tracking-normal text-slate-900"
             >
               Why Learn With Us
             </h2>
             <p
-              class="mt-3 text-[15px] font-normal leading-relaxed text-[#62748E]"
+              class="mt-3 text-base font-normal leading-relaxed text-slate-500"
             >
               Everything we build is designed around one goal — helping you get
               results you can use.
@@ -540,17 +524,17 @@
           <div class="mt-12 flex flex-wrap items-stretch gap-5 lg:flex-nowrap">
             <!-- Card 1 -->
             <div
-              class="flex w-full flex-col items-center rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white p-6 text-center shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md sm:w-[calc(50%-10px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col items-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-xs transition hover:shadow-md sm:w-auto sm:basis-5/12 sm:grow lg:basis-0 lg:flex-1"
             >
               <div
-                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#EEF2FF] text-[#4F39F6]"
+                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600"
               >
                 <i data-lucide="layers" class="size-5"></i>
               </div>
-              <h3 class="mt-4 text-[16px] font-bold text-[#0F172B]">
+              <h3 class="mt-4 text-base font-bold text-slate-900">
                 Practical Projects
               </h3>
-              <p class="mt-2 text-[13.5px] leading-relaxed text-[#62748E]">
+              <p class="mt-2 text-sm leading-relaxed text-slate-500">
                 Every course includes real-world projects you can add directly
                 to your portfolio.
               </p>
@@ -558,17 +542,17 @@
 
             <!-- Card 2 -->
             <div
-              class="flex w-full flex-col items-center rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white p-6 text-center shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md sm:w-[calc(50%-10px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col items-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-xs transition hover:shadow-md sm:w-auto sm:basis-5/12 sm:grow lg:basis-0 lg:flex-1"
             >
               <div
-                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#EEF2FF] text-[#4F39F6]"
+                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600"
               >
                 <i data-lucide="award" class="size-5"></i>
               </div>
-              <h3 class="mt-4 text-[16px] font-bold text-[#0F172B]">
+              <h3 class="mt-4 text-base font-bold text-slate-900">
                 Expert Instructors
               </h3>
-              <p class="mt-2 text-[13.5px] leading-relaxed text-[#62748E]">
+              <p class="mt-2 text-sm leading-relaxed text-slate-500">
                 Learn from professionals with years of industry and teaching
                 experience.
               </p>
@@ -576,17 +560,17 @@
 
             <!-- Card 3 -->
             <div
-              class="flex w-full flex-col items-center rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white p-6 text-center shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md sm:w-[calc(50%-10px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col items-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-xs transition hover:shadow-md sm:w-auto sm:basis-5/12 sm:grow lg:basis-0 lg:flex-1"
             >
               <div
-                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#EEF2FF] text-[#4F39F6]"
+                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600"
               >
                 <i data-lucide="trending-up" class="size-5"></i>
               </div>
-              <h3 class="mt-4 text-[16px] font-bold text-[#0F172B]">
+              <h3 class="mt-4 text-base font-bold text-slate-900">
                 Career-Focused Content
               </h3>
-              <p class="mt-2 text-[13.5px] leading-relaxed text-[#62748E]">
+              <p class="mt-2 text-sm leading-relaxed text-slate-500">
                 Curriculum designed around the skills that employers and clients
                 actually need.
               </p>
@@ -594,17 +578,17 @@
 
             <!-- Card 4 -->
             <div
-              class="flex w-full flex-col items-center rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white p-6 text-center shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md sm:w-[calc(50%-10px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col items-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-xs transition hover:shadow-md sm:w-auto sm:basis-5/12 sm:grow lg:basis-0 lg:flex-1"
             >
               <div
-                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#EEF2FF] text-[#4F39F6]"
+                class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600"
               >
                 <i data-lucide="target" class="size-5"></i>
               </div>
-              <h3 class="mt-4 text-[16px] font-bold text-[#0F172B]">
+              <h3 class="mt-4 text-base font-bold text-slate-900">
                 Flexible Learning
               </h3>
-              <p class="mt-2 text-[13.5px] leading-relaxed text-[#62748E]">
+              <p class="mt-2 text-sm leading-relaxed text-slate-500">
                 Study at your own pace with structured sessions and clear
                 learning objectives.
               </p>
@@ -622,14 +606,14 @@
             class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center"
           >
             <h2
-              class="text-[38px] font-bold leading-[47.5px] tracking-normal text-[#0F172B]"
+              class="text-4xl font-bold leading-tight tracking-normal text-slate-900"
             >
               Learn From Experienced Instructors
             </h2>
 
             <a
               href="#"
-              class="inline-flex h-[41.37px] w-fit shrink-0 items-center justify-center gap-1.5 rounded-[10px] border border-[#E2E8F0] bg-white px-4 text-[14px] font-semibold text-[#4F39F6] transition hover:bg-gray-50"
+              class="inline-flex h-10 w-fit shrink-0 items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 text-sm font-semibold text-indigo-600 transition hover:bg-slate-50"
             >
               <span>All Instructors</span>
               <i data-lucide="chevron-right" class="size-4"></i>
@@ -640,25 +624,23 @@
           <div class="mt-12 flex flex-wrap items-stretch gap-6 lg:flex-nowrap">
             <!-- Card 1: Ahmed Mohamed -->
             <article
-              class="flex w-full flex-col overflow-hidden rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md md:w-[calc(50%-12px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs transition hover:shadow-md md:w-auto md:basis-5/12 md:grow lg:basis-0 lg:flex-1"
             >
               <!-- Top Header -->
               <div
-                class="flex flex-col items-center bg-[#EEF2FF] px-6 pt-8 pb-5 text-center"
+                class="flex flex-col items-center bg-indigo-50 px-6 pb-5 pt-8 text-center"
               >
                 <img
                   src="assets/images/Ahmed_Ph.jpg"
                   alt="Ahmed Mohamed"
-                  class="size-20 rounded-full border-[3.44px] border-white object-cover shadow-xs"
+                  class="size-20 rounded-full border-4 border-white object-cover shadow-xs"
                 />
                 <h3
-                  class="mt-3.5 text-[18px] font-bold leading-snug text-[#0F172B]"
+                  class="mt-3.5 text-lg font-bold leading-snug text-slate-900"
                 >
                   Ahmed Mohamed
                 </h3>
-                <p
-                  class="mt-1 text-[14px] font-semibold leading-5 text-[#4F39F6]"
-                >
+                <p class="mt-1 text-sm font-semibold leading-5 text-indigo-600">
                   WordPress Developer &amp; Instructor
                 </p>
               </div>
@@ -666,7 +648,7 @@
               <!-- Bottom Body -->
               <div class="flex flex-1 flex-col p-6">
                 <p
-                  class="line-clamp-3 text-[14px] font-normal leading-relaxed text-[#62748E]"
+                  class="line-clamp-3 text-sm font-normal leading-relaxed text-slate-500"
                 >
                   Ahmed is a WordPress developer and instructor with seven years
                   of experience building dynamic websites and teaching practical
@@ -676,17 +658,17 @@
                 <!-- Tech Tags -->
                 <div class="mt-4 flex flex-wrap items-center gap-2">
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     WordPress
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     Elementor
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     ACF
                   </span>
@@ -695,7 +677,7 @@
                 <!-- Bottom Meta & CTA -->
                 <div class="mt-auto pt-5">
                   <div
-                    class="flex items-center justify-between text-[13px] text-[#94A3B8]"
+                    class="flex items-center justify-between text-xs text-slate-400"
                   >
                     <span class="inline-flex items-center gap-1.5">
                       <i data-lucide="book-open" class="size-3.5"></i>
@@ -709,7 +691,7 @@
 
                   <a
                     href="#"
-                    class="mt-4 flex w-full items-center justify-center rounded-[10px] border border-[#E2E8F0] bg-white py-2.5 text-[14px] font-semibold text-[#4F39F6] transition hover:bg-[#EEF2FF]/60"
+                    class="mt-4 flex w-full items-center justify-center rounded-lg border border-slate-200 bg-white py-2.5 text-sm font-semibold text-indigo-600 transition hover:bg-indigo-50/60"
                   >
                     View Profile
                   </a>
@@ -719,25 +701,23 @@
 
             <!-- Card 2: Sara Ali -->
             <article
-              class="flex w-full flex-col overflow-hidden rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md md:w-[calc(50%-12px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs transition hover:shadow-md md:w-auto md:basis-5/12 md:grow lg:basis-0 lg:flex-1"
             >
               <!-- Top Header -->
               <div
-                class="flex flex-col items-center bg-[#EEF2FF] px-6 pt-8 pb-5 text-center"
+                class="flex flex-col items-center bg-indigo-50 px-6 pb-5 pt-8 text-center"
               >
                 <img
                   src="assets/images/Sara_Ph.jpg"
                   alt="Sara Ahmed"
-                  class="size-20 rounded-full border-[3.44px] border-white object-cover shadow-xs"
+                  class="size-20 rounded-full border-4 border-white object-cover shadow-xs"
                 />
                 <h3
-                  class="mt-3.5 text-[18px] font-bold leading-snug text-[#0F172B]"
+                  class="mt-3.5 text-lg font-bold leading-snug text-slate-900"
                 >
                   Sara Ali
                 </h3>
-                <p
-                  class="mt-1 text-[14px] font-semibold leading-5 text-[#4F39F6]"
-                >
+                <p class="mt-1 text-sm font-semibold leading-5 text-indigo-600">
                   Senior Frontend Developer
                 </p>
               </div>
@@ -745,7 +725,7 @@
               <!-- Bottom Body -->
               <div class="flex flex-1 flex-col p-6">
                 <p
-                  class="line-clamp-3 text-[14px] font-normal leading-relaxed text-[#62748E]"
+                  class="line-clamp-3 text-sm font-normal leading-relaxed text-slate-500"
                 >
                   Sara is a senior frontend developer with six years of
                   experience in modern web technologies. She specializes in
@@ -755,22 +735,22 @@
                 <!-- Tech Tags -->
                 <div class="mt-4 flex flex-wrap items-center gap-2">
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     HTML
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     CSS
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     JavaScript
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     React
                   </span>
@@ -779,7 +759,7 @@
                 <!-- Bottom Meta & CTA -->
                 <div class="mt-auto pt-5">
                   <div
-                    class="flex items-center justify-between text-[13px] text-[#94A3B8]"
+                    class="flex items-center justify-between text-xs text-slate-400"
                   >
                     <span class="inline-flex items-center gap-1.5">
                       <i data-lucide="book-open" class="size-3.5"></i>
@@ -793,7 +773,7 @@
 
                   <a
                     href="#"
-                    class="mt-4 flex w-full items-center justify-center rounded-[10px] border border-[#E2E8F0] bg-white py-2.5 text-[14px] font-semibold text-[#4F39F6] transition hover:bg-[#EEF2FF]/60"
+                    class="mt-4 flex w-full items-center justify-center rounded-lg border border-slate-200 bg-white py-2.5 text-sm font-semibold text-indigo-600 transition hover:bg-indigo-50/60"
                   >
                     View Profile
                   </a>
@@ -803,25 +783,23 @@
 
             <!-- Card 3: Omar Hassan -->
             <article
-              class="flex w-full flex-col overflow-hidden rounded-[14px] border-[0.69px] border-[#E2E8F0] bg-white shadow-[0_2px_10px_rgba(15,23,42,0.02)] transition hover:shadow-md md:w-[calc(50%-12px)] lg:w-auto lg:flex-1"
+              class="flex w-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs transition hover:shadow-md md:w-auto md:basis-5/12 md:grow lg:basis-0 lg:flex-1"
             >
               <!-- Top Header -->
               <div
-                class="flex flex-col items-center bg-[#EEF2FF] px-6 pt-8 pb-5 text-center"
+                class="flex flex-col items-center bg-indigo-50 px-6 pb-5 pt-8 text-center"
               >
                 <img
                   src="assets/images/Omar_Ph.jpg"
                   alt="Omar Hassan"
-                  class="size-20 rounded-full border-[3.44px] border-white object-cover shadow-xs"
+                  class="size-20 rounded-full border-4 border-white object-cover shadow-xs"
                 />
                 <h3
-                  class="mt-3.5 text-[18px] font-bold leading-snug text-[#0F172B]"
+                  class="mt-3.5 text-lg font-bold leading-snug text-slate-900"
                 >
                   Omar Hassan
                 </h3>
-                <p
-                  class="mt-1 text-[14px] font-semibold leading-5 text-[#4F39F6]"
-                >
+                <p class="mt-1 text-sm font-semibold leading-5 text-indigo-600">
                   Business &amp; Leadership Trainer
                 </p>
               </div>
@@ -829,7 +807,7 @@
               <!-- Bottom Body -->
               <div class="flex flex-1 flex-col p-6">
                 <p
-                  class="line-clamp-3 text-[14px] font-normal leading-relaxed text-[#62748E]"
+                  class="line-clamp-3 text-sm font-normal leading-relaxed text-slate-500"
                 >
                   Omar is a certified business and leadership trainer with nine
                   years of experience working with teams and organizations
@@ -839,17 +817,17 @@
                 <!-- Tech Tags -->
                 <div class="mt-4 flex flex-wrap items-center gap-2">
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     Leadership
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     Communication
                   </span>
                   <span
-                    class="rounded-lg border-[0.69px] border-[#E2E8F0] bg-[#F1F5F9] px-2.5 py-1 text-[12px] font-medium text-[#475569]"
+                    class="rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
                   >
                     Entrepreneurship
                   </span>
@@ -858,7 +836,7 @@
                 <!-- Bottom Meta & CTA -->
                 <div class="mt-auto pt-5">
                   <div
-                    class="flex items-center justify-between text-[13px] text-[#94A3B8]"
+                    class="flex items-center justify-between text-xs text-slate-400"
                   >
                     <span class="inline-flex items-center gap-1.5">
                       <i data-lucide="book-open" class="size-3.5"></i>
@@ -872,7 +850,7 @@
 
                   <a
                     href="#"
-                    class="mt-4 flex w-full items-center justify-center rounded-[10px] border border-[#E2E8F0] bg-white py-2.5 text-[14px] font-semibold text-[#4F39F6] transition hover:bg-[#EEF2FF]/60"
+                    class="mt-4 flex w-full items-center justify-center rounded-lg border border-slate-200 bg-white py-2.5 text-sm font-semibold text-indigo-600 transition hover:bg-indigo-50/60"
                   >
                     View Profile
                   </a>
@@ -884,19 +862,17 @@
       </section>
       <!-- End Instructors Section -->
       <!-- Ready to Start Section -->
-      <section class="ready-star bg-[#4F39F6]">
+      <section class="ready-star bg-indigo-600">
         <div
-          class="container mx-auto flex max-w-[1200px] flex-col items-center px-8 py-20 text-center"
+          class="container mx-auto flex max-w-300 flex-col items-center px-8 py-20 text-center"
         >
           <h2
-            class="text-[36px] font-extrabold leading-[45px] tracking-normal text-white"
+            class="text-4xl font-extrabold leading-tight tracking-normal text-white"
           >
             Ready to Start Learning?
           </h2>
 
-          <p
-            class="mt-4 max-w-[600px] text-[18px] leading-relaxed text-[#E0E7FF]"
-          >
+          <p class="mt-4 max-w-150 text-lg leading-relaxed text-indigo-100">
             Explore our available courses and choose the learning path that fits
             <br class="hidden sm:inline" />
             your goals.
@@ -904,7 +880,7 @@
 
           <a
             href="#"
-            class="mt-8 inline-flex h-[52px] items-center justify-center gap-2.5 rounded-xl bg-white px-8 text-[15px] font-semibold text-[#4F39F6] shadow-[0_4px_14px_rgba(15,23,42,0.08)] transition hover:bg-[#EEF2FF]"
+            class="mt-8 inline-flex h-13 items-center justify-center gap-2.5 rounded-xl bg-white px-8 text-base font-semibold text-indigo-600 shadow-md transition hover:bg-indigo-50"
           >
             <span>Browse All Courses</span>
             <i data-lucide="arrow-right" class="size-4"></i>
@@ -914,24 +890,24 @@
       <!-- End Ready to Start Section -->
     </main>
     <!-- Footer Section -->
-    <footer class="footer bg-[#0F172B]">
-      <div class="container mx-auto max-w-[1200px] px-8 py-14">
+    <footer class="footer bg-slate-900">
+      <div class="container mx-auto max-w-300 px-8 py-14">
         <!-- Top 4 Columns -->
         <div class="flex justify-between gap-10">
           <!-- Column 1: Brand & Socials -->
           <div class="flex-1">
             <a href="#" class="inline-flex items-center gap-2.5">
               <span
-                class="flex size-9 shrink-0 items-center justify-center rounded-[10px] bg-[#4F39F6] text-white"
+                class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-indigo-600 text-white"
               >
                 <i data-lucide="graduation-cap" class="size-5"></i>
               </span>
-              <span class="text-[18px] font-bold tracking-tight text-white">
+              <span class="text-lg font-bold tracking-tight text-white">
                 SkillUp Academy
               </span>
             </a>
 
-            <p class="mt-4 text-[14px] leading-relaxed text-[#94A3B8]">
+            <p class="mt-4 text-sm leading-relaxed text-slate-400">
               Practical technology and business courses built around real-world
               projects, delivered by experienced instructors.
             </p>
@@ -987,13 +963,11 @@
 
           <!-- Column 2: Quick Links -->
           <div class="flex-1">
-            <h3
-              class="text-[12px] font-bold uppercase tracking-[0.08em] text-white"
-            >
+            <h3 class="text-xs font-bold uppercase tracking-wider text-white">
               QUICK LINKS
             </h3>
             <ul
-              class="mt-5 flex flex-col gap-4 text-[14px] font-medium leading-5 tracking-normal text-[#94A3B8]"
+              class="mt-5 flex flex-col gap-4 text-sm font-medium leading-5 tracking-normal text-slate-400"
             >
               <li>
                 <a href="#" class="inline-block transition hover:text-white"
@@ -1025,13 +999,11 @@
 
           <!-- Column 3: Categories -->
           <div class="flex-1">
-            <h3
-              class="text-[12px] font-bold uppercase tracking-[0.08em] text-white"
-            >
+            <h3 class="text-xs font-bold uppercase tracking-wider text-white">
               CATEGORIES
             </h3>
             <ul
-              class="mt-5 flex flex-col gap-4 text-[14px] font-medium leading-5 tracking-normal text-[#94A3B8]"
+              class="mt-5 flex flex-col gap-4 text-sm font-medium leading-5 tracking-normal text-slate-400"
             >
               <li>
                 <a href="#" class="inline-block transition hover:text-white"
@@ -1063,20 +1035,18 @@
 
           <!-- Column 4: Contact -->
           <div class="flex-1">
-            <h3
-              class="text-[12px] font-bold uppercase tracking-[0.08em] text-white"
-            >
+            <h3 class="text-xs font-bold uppercase tracking-wider text-white">
               CONTACT
             </h3>
             <div class="mt-5 flex flex-col gap-4">
               <a
                 href="mailto:info@skillupacademy.com"
-                class="inline-flex items-center gap-2 text-[14px] font-medium leading-5 text-[#94A3B8] transition hover:text-white"
+                class="inline-flex items-center gap-2 text-sm font-medium leading-5 text-slate-400 transition hover:text-white"
               >
                 <i data-lucide="mail" class="size-4 shrink-0"></i>
                 <span>info@skillupacademy.com</span>
               </a>
-              <p class="text-[13px] leading-5 text-[#64748B]">
+              <p class="text-xs leading-5 text-slate-500">
                 Available Sun - Thu, 9am - 5pm
               </p>
             </div>
@@ -1085,15 +1055,15 @@
 
         <!-- Bottom Copyright & Legal -->
         <div
-          class="mt-12 flex items-center justify-between border-t border-[#1E293B] pt-6 text-[13px] text-[#64748B]"
+          class="mt-12 flex items-center justify-between border-t border-slate-800 pt-6 text-xs text-slate-500"
         >
           <p>&copy; 2026 SkillUp Academy. All rights reserved.</p>
 
           <div class="flex items-center gap-6">
-            <a href="#" class="transition hover:text-[#94A3B8]"
+            <a href="#" class="transition hover:text-slate-400"
               >Privacy Policy</a
             >
-            <a href="#" class="transition hover:text-[#94A3B8]">Terms of Use</a>
+            <a href="#" class="transition hover:text-slate-400">Terms of Use</a>
           </div>
         </div>
       </div>
